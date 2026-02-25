@@ -23,10 +23,6 @@ topsis_results.csv
 topsis_original_ranking.png
 topsis_sensitivity_analysis.csv
 topsis_sensitivity_ranking.png
-screenshots/
-    ├── orig.png
-    ├── sensitive.png
-    └── table.png
 README.md
 ```
 
@@ -80,7 +76,7 @@ Weights:
 
 ### 📈 Visualization
 
-![Original Ranking](screenshots/orig.png)
+![Original Ranking](screenshots/original.png)
 
 ---
 
@@ -96,13 +92,18 @@ Modified Weights:
 
 ### 📈 Visualization
 
-![Sensitivity Ranking](screenshots/sensitive.png)
+![Sensitivity Ranking](screenshots/sensitivity.png)
 
 ---
 
+## 📋 Original Ranking Table
+
+![Original Table](screenshots/org_table.png)
+
+
 ## 📋 Sensitivity Ranking Table
 
-![Sensitivity Table](screenshots/table.png)
+![Sensitivity Table](screenshots/sens_table.png)
 
 ---
 
