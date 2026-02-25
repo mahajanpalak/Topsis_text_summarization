@@ -1,0 +1,6 @@
+Model,Sensitivity_Score,Sensitivity_Rank
+google/pegasus-xsum,0.6171978629527268,1.0
+sshleifer/distilbart-cnn-12-6,0.5464360682045147,2.0
+facebook/bart-large-cnn,0.4506976438903309,3.0
+google/flan-t5-small,0.42621211102977136,4.0
+t5-small,0.32994142823026945,5.0

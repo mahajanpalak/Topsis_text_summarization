@@ -1,0 +1,6 @@
+Model,ROUGE-1,ROUGE-2,ROUGE-L,Inference_Time,TOPSIS_Score,Rank
+sshleifer/distilbart-cnn-12-6,43.5,20.8,39.7,1.5,0.7007210459491545,1.0
+google/flan-t5-small,42.5,20.3,39.1,1.9,0.569251283055265,2.0
+t5-small,39.2,19.55,36.8,1.8,0.5240206208512344,3.0
+google/pegasus-xsum,47.21,24.56,44.9,3.0,0.4112771815534196,4.0
+facebook/bart-large-cnn,44.16,21.28,40.9,2.5,0.3870375860301644,5.0
